@@ -1,0 +1,10 @@
+C:\Users\khany\OneDrive\Desktop\3RD YEAR\Assesments\Software Design and Testing - SDT 621\FA 1\Q3\ProLanguage\bin\Debug\ProLanguage.exe.config
+C:\Users\khany\OneDrive\Desktop\3RD YEAR\Assesments\Software Design and Testing - SDT 621\FA 1\Q3\ProLanguage\bin\Debug\ProLanguage.exe
+C:\Users\khany\OneDrive\Desktop\3RD YEAR\Assesments\Software Design and Testing - SDT 621\FA 1\Q3\ProLanguage\bin\Debug\ProLanguage.pdb
+C:\Users\khany\OneDrive\Desktop\3RD YEAR\Assesments\Software Design and Testing - SDT 621\FA 1\Q3\ProLanguage\obj\Debug\ProLanguage.csproj.AssemblyReference.cache
+C:\Users\khany\OneDrive\Desktop\3RD YEAR\Assesments\Software Design and Testing - SDT 621\FA 1\Q3\ProLanguage\obj\Debug\ProLanguage.Form1.resources
+C:\Users\khany\OneDrive\Desktop\3RD YEAR\Assesments\Software Design and Testing - SDT 621\FA 1\Q3\ProLanguage\obj\Debug\ProLanguage.Properties.Resources.resources
+C:\Users\khany\OneDrive\Desktop\3RD YEAR\Assesments\Software Design and Testing - SDT 621\FA 1\Q3\ProLanguage\obj\Debug\ProLanguage.csproj.GenerateResource.cache
+C:\Users\khany\OneDrive\Desktop\3RD YEAR\Assesments\Software Design and Testing - SDT 621\FA 1\Q3\ProLanguage\obj\Debug\ProLanguage.csproj.CoreCompileInputs.cache
+C:\Users\khany\OneDrive\Desktop\3RD YEAR\Assesments\Software Design and Testing - SDT 621\FA 1\Q3\ProLanguage\obj\Debug\ProLanguage.exe
+C:\Users\khany\OneDrive\Desktop\3RD YEAR\Assesments\Software Design and Testing - SDT 621\FA 1\Q3\ProLanguage\obj\Debug\ProLanguage.pdb

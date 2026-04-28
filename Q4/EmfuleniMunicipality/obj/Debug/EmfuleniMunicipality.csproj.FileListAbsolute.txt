@@ -1,0 +1,7 @@
+C:\Users\khany\OneDrive\Desktop\3RD YEAR\Assesments\Software Design and Testing - SDT 621\FA 1\Q4\EmfuleniMunicipality\bin\Debug\EmfuleniMunicipality.exe.config
+C:\Users\khany\OneDrive\Desktop\3RD YEAR\Assesments\Software Design and Testing - SDT 621\FA 1\Q4\EmfuleniMunicipality\bin\Debug\EmfuleniMunicipality.exe
+C:\Users\khany\OneDrive\Desktop\3RD YEAR\Assesments\Software Design and Testing - SDT 621\FA 1\Q4\EmfuleniMunicipality\bin\Debug\EmfuleniMunicipality.pdb
+C:\Users\khany\OneDrive\Desktop\3RD YEAR\Assesments\Software Design and Testing - SDT 621\FA 1\Q4\EmfuleniMunicipality\obj\Debug\EmfuleniMunicipality.csproj.AssemblyReference.cache
+C:\Users\khany\OneDrive\Desktop\3RD YEAR\Assesments\Software Design and Testing - SDT 621\FA 1\Q4\EmfuleniMunicipality\obj\Debug\EmfuleniMunicipality.csproj.CoreCompileInputs.cache
+C:\Users\khany\OneDrive\Desktop\3RD YEAR\Assesments\Software Design and Testing - SDT 621\FA 1\Q4\EmfuleniMunicipality\obj\Debug\EmfuleniMunicipality.exe
+C:\Users\khany\OneDrive\Desktop\3RD YEAR\Assesments\Software Design and Testing - SDT 621\FA 1\Q4\EmfuleniMunicipality\obj\Debug\EmfuleniMunicipality.pdb
